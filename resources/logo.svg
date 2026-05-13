@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Punjab Electric logo">
+  <defs>
+    <linearGradient id="bg" x1="36" y1="30" x2="220" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="82" y1="38" x2="172" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fde047"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="220" height="220" rx="48" fill="url(#bg)"/>
+  <path d="M146 32 70 142h51l-15 82 82-120h-53l11-72Z" fill="url(#bolt)" stroke="#fff7ed" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M73 197h110" stroke="#5eead4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M92 174h72" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".95"/>
+</svg>

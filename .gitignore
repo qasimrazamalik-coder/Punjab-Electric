@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-build/
+build/
+dist/
+*.log
+*.err.log
+Thumbs.db
+.DS_Store
+
+# Keep final public release artifacts, but ignore expanded package folders.
+release/*/
+
+# Runtime data belongs in Windows AppData, not the repo.
+bills/*
+!bills/.gitkeep
+backups/*
+!backups/.gitkeep

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Milk Pack 1L",
+    "code": "MILK001",
+    "price": 280.0,
+    "stock": 40,
+    "category": "Dairy"
+  },
+  {
+    "name": "Sugar 1kg",
+    "code": "SUG001",
+    "price": 190.0,
+    "stock": 60,
+    "category": "Grocery"
+  },
+  {
+    "name": "Tea 190g",
+    "code": "TEA190",
+    "price": 620.0,
+    "stock": 4,
+    "category": "Beverage"
+  },
+  {
+    "name": "Cooking Oil 1L",
+    "code": "OIL001",
+    "price": 540.0,
+    "stock": 35,
+    "category": "Grocery"
+  },
+  {
+    "name": "Dishwash Bar",
+    "code": "DISH001",
+    "price": 80.0,
+    "stock": 5,
+    "category": "Household"
+  }
+]
